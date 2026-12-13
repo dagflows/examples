@@ -92,8 +92,9 @@ export const ingestOrders = wf.node(
 ## Deploy It
 
 Follow [Deploy an Example on Dagflows](../README.md#deploy-an-example-on-dagflows) with the folder
-of your language. If you deployed step 1, replace the repository's files with this step's, push,
-and click **Deploy**. The run takes no payload.
+of your language as the root directory, such as `02-typed-node/python`. If you deployed step 1,
+move your workflow on to it instead, as in
+[Moving On to the Next Step](../README.md#moving-on-to-the-next-step). The run takes no payload.
 
 ## What You'll See
 

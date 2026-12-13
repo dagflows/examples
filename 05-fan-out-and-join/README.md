@@ -19,7 +19,7 @@ joins them. Six nodes in three languages:
   below 0.34.
 - `build_report` reports the tiers, the discounts and the total after them.
 
-This folder is the whole example. Copy all of it:
+This folder is the whole example:
 
 ```
 dagflows.yaml          the workspace: the workflow's name and its three projects
@@ -91,9 +91,10 @@ node "apply_pricing" expects a RiskScores from "score_risk", but "score_risk" pr
 
 ## Deploy It
 
-Follow [Deploy an Example on Dagflows](../README.md#deploy-an-example-on-dagflows) with this whole
-folder, or replace your repository's files with it, push, and click **Deploy**. Dagflows builds the
-three projects in the same deploy. The run takes no payload.
+Follow [Deploy an Example on Dagflows](../README.md#deploy-an-example-on-dagflows) with
+`05-fan-out-and-join` as the root directory. If you deployed an earlier step, move your workflow
+on to it instead, as in [Moving On to the Next Step](../README.md#moving-on-to-the-next-step).
+Dagflows builds the three projects in the same deploy. The run takes no payload.
 
 ## What You'll See
 

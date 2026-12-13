@@ -8,7 +8,7 @@ runs them as one workflow, handing each node its parent's output whatever langua
 ingest_orders (Python) → validate_orders (Go) → build_report (Python)
 ```
 
-This folder is the whole example. Copy all of it:
+This folder is the whole example:
 
 ```
 dagflows.yaml          the workspace: the workflow's name and its two projects
@@ -18,7 +18,7 @@ go-orders/             Go: validate_orders
 
 ## The Code
 
-**[dagflows.yaml](dagflows.yaml)** makes the repository a workspace, several projects built as one
+**[dagflows.yaml](dagflows.yaml)** makes the folder a workspace, several projects built as one
 workflow:
 
 ```yaml
@@ -65,9 +65,9 @@ wf.Node(validateOrders, wf.External[Orders]("ingest_orders"), df.NodeOptions{Key
 
 ## Deploy It
 
-Follow [Deploy an Example on Dagflows](../README.md#deploy-an-example-on-dagflows) with this whole
-folder, so `dagflows.yaml` is at the root of the repository. Dagflows builds the Python and the Go
-project in the same deploy. The run takes no payload.
+Follow [Deploy an Example on Dagflows](../README.md#deploy-an-example-on-dagflows) with
+`04-two-languages` as the root directory. Its `dagflows.yaml` lists the Python and the Go project,
+so Dagflows builds both in the same deploy. The run takes no payload.
 
 ## What You'll See
 

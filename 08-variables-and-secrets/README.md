@@ -19,7 +19,7 @@ into the repository.
                     REPORT_SIGNING_KEY
 ```
 
-This folder is the whole example. Copy all of it:
+This folder is the whole example:
 
 ```
 dagflows.yaml          the workspace: the workflow's name and its three projects
@@ -97,7 +97,9 @@ which, for example `node "apply_pricing" names DISCOUNT_CENTS`.
    ![The project's secret](../images/08-secret.png)
 
 3. **Deploy and run.** Follow [Deploy an Example on Dagflows](../README.md#deploy-an-example-on-dagflows)
-   with this whole folder, or replace your repository's files with it, push, and click **Deploy**.
+   with `08-variables-and-secrets` as the root directory. If you deployed an earlier step, move
+   your workflow on to it instead, as in
+   [Moving On to the Next Step](../README.md#moving-on-to-the-next-step).
    Then run it with [orders.json](orders.json) as the payload, as in
    [step 6](../06-trigger#deploy-it), or send the orders to the webhook of step 7.
 

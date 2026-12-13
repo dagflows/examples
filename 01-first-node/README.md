@@ -92,7 +92,8 @@ And per language:
 ## Deploy It
 
 Follow [Deploy an Example on Dagflows](../README.md#deploy-an-example-on-dagflows) with the folder
-of your language. The run takes no payload.
+of your language as the root directory: `01-first-node/python`, `01-first-node/go` or
+`01-first-node/node`. The run takes no payload.
 
 ## What You'll See
 

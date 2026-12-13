@@ -18,7 +18,7 @@ signed HTTP request, a shop or a payment service say, starts a run by posting th
                    build_report (Python)
 ```
 
-This folder is the whole example, the same as step 6's. Copy all of it:
+This folder is the whole example, the same as step 6's:
 
 ```
 dagflows.yaml          the workspace: the workflow's name and its three projects
@@ -41,7 +41,9 @@ webhook, `source` and `source_id`. In Python that is `ctx.trigger.attributes["so
 ## Deploy It
 
 If your workflow runs step 6, there is nothing to deploy. Otherwise, follow
-[Deploy an Example on Dagflows](../README.md#deploy-an-example-on-dagflows) with this whole folder.
+[Deploy an Example on Dagflows](../README.md#deploy-an-example-on-dagflows) with `07-webhook` as the
+root directory. If you deployed an earlier step, move your workflow on to it instead, as in
+[Moving On to the Next Step](../README.md#moving-on-to-the-next-step).
 
 ### Connect the Trigger to a Webhook
 

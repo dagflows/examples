@@ -8,8 +8,8 @@ and the token at the end of a webhook's URL.
 | File | Where | What it shows |
 |---|---|---|
 | `new-project.png` | Projects → **New project** | The Create project dialog, named `Examples` |
-| `new-workflow.png` | The project → **New workflow** | The Create workflow dialog: `order-pipeline`, the repository's URL, branch `main` |
-| `deploy.png` | The workflow → **Deploy** | The Deploy workflow dialog, **Commit hash** left empty |
+| `new-workflow.png` | The project → **New workflow** | The Create workflow dialog: `order-pipeline`, `https://github.com/dagflows/examples`, branch `main`, root directory `01-first-node/python` |
+| `deploy.png` | The workflow → **Deploy** | The Deploy workflow dialog, **Reference type** **Tag** and the tag `v1.0.0` |
 | `build.png` | The workflow → **Builds** | A finished build of step 1 |
 | `run.png` | The workflow → **Runs** → **Run** | The Run workflow dialog, the payload box empty |
 | `run-detail.png` | A run of step 1 | `ingest_orders` succeeded, its log reading `ingested 5 orders` |

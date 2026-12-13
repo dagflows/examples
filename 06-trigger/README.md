@@ -16,7 +16,7 @@ against the trigger's type before the run starts, so no node ever sees a malform
                    build_report (Python)
 ```
 
-This folder is the whole example. Copy all of it:
+This folder is the whole example:
 
 ```
 dagflows.yaml          the workspace: the workflow's name and its three projects
@@ -54,8 +54,9 @@ def ingest_orders(batch: Orders, ctx: Ctx) -> Orders:
 
 ## Deploy It
 
-Follow [Deploy an Example on Dagflows](../README.md#deploy-an-example-on-dagflows) with this whole
-folder, or replace your repository's files with it, push, and click **Deploy**.
+Follow [Deploy an Example on Dagflows](../README.md#deploy-an-example-on-dagflows) with
+`06-trigger` as the root directory. If you deployed an earlier step, move your workflow on to it
+instead, as in [Moving On to the Next Step](../README.md#moving-on-to-the-next-step).
 
 This time the run takes the orders. On the **Runs** tab, click **Run**. The **Payload** box opens
 with an example built from `Orders`. Replace it with the contents of [orders.json](orders.json) and

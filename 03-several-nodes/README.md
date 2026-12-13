@@ -83,8 +83,9 @@ export const validateOrders = wf.node(
 ## Deploy It
 
 Follow [Deploy an Example on Dagflows](../README.md#deploy-an-example-on-dagflows) with the folder
-of your language, or replace your repository's files with this step's, push, and click **Deploy**.
-The run takes no payload.
+of your language as the root directory, such as `03-several-nodes/python`. If you deployed an
+earlier step, move your workflow on to it instead, as in
+[Moving On to the Next Step](../README.md#moving-on-to-the-next-step). The run takes no payload.
 
 ## What You'll See
 
